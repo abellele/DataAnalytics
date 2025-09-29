@@ -1,0 +1,30 @@
+#root {
+  max-width: 1280px;
+  margin: auto;
+  text-align: center;
+  justify-content: center;
+}
+
+body {
+  background-color:rgb(37, 106, 209);
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-image: url('/src/assets/medic.png');
+  background-size: auto;
+  background-position: center;
+  background-repeat: repeat; 
+  position: relative;
+}
+
+.layout h1 {
+  color:rgb(255, 255, 255); 
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.84); 
+}
+
+
+
+
